@@ -8,43 +8,59 @@ import { ProjectCard } from "@/components/ui/ProjectCard"
 import { SkillBadge } from "@/components/ui/SkillBadge"
 
 const Github = ({ className }: { className?: string }) => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.2c3-.3 6-1.5 6-6.5a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 5 3 6.2 6 6.5a4.8 4.8 0 0 0-1 3.2v4"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.2c3-.3 6-1.5 6-6.5a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 5 3 6.2 6 6.5a4.8 4.8 0 0 0-1 3.2v4" /></svg>
 )
 
 const Linkedin = ({ className }: { className?: string }) => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></svg>
 )
 
 const projects = [
   {
-    title: "Mini SaaS Dashboard",
-    description: "A high-performance analytics dashboard with real-time data visualization, built for modern enterprises.",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Recharts"],
-    imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop", // placeholder with real unsplash URL for now since generate_image failed
-    liveUrl: "#",
-    repoUrl: "#",
+    title: "Hulubeje Website",
+    description: "A landing page for the HuluBeje E-commerce Website. It features a modern and responsive design with a focus on user experience.",
+    tags: ["Next.js", "Framer Motion", "React", "TypeScript", "Tailwind CSS"],
+    imageUrl: "/hb.png",
+    liveUrl: "https://hulubeje.com",
+    // repoUrl: "https://github.com/OritSamuel/Hulubeje-landingpage",
   },
   {
-    title: "Loyalty & Rewards System",
+    title: "Amra Loyalty & Rewards System",
     description: "Multi-layered customer retention platform featuring spending analytics and automated reward tier calculation.",
     tags: ["React", "PostgreSQL", "Next.js", "Server Actions"],
-    imageUrl: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=2070&auto=format&fit=crop",
-    liveUrl: "#",
-    repoUrl: "#",
+    imageUrl: "/amra.png",
+    liveUrl: "https://amra-loyalty-system.vercel.app/",
+    repoUrl: "https://github.com/oritsamuel/loyalty-system.git",
   },
   {
-    title: "Creator Tipping Platform",
-    description: "Secure, global payment processing for content creators with integrated dashboard and transaction history.",
+    title: "Waiter Tipping Platform",
+    description: "Waiter’s tipping platform is a web application that enables customers to tip waiters directly through the platform. It also provides a dashboard for waiters to track their tips and manage their earnings.",
     tags: ["Stripe", "Next.js", "Authentication", "Framer Motion"],
-    imageUrl: "https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=2070&auto=format&fit=crop",
-    liveUrl: "#",
-    repoUrl: "#",
+    imageUrl: "/waiter.png",
+    liveUrl: "https://tip.hulubeje.com/",
+    //repoUrl: "#",
+  },
+  {
+    title: "Branded QR Generator",
+    description: "Customizable QR code generation with your brand identity",
+    tags: ["Stripe", "Next.js", "Authentication", "Framer Motion"],
+    imageUrl: "/qr.png",
+    liveUrl: "https://branded-qr-generator-xi.vercel.app/",
+    //repoUrl: "#",
+  },
+  {
+    title: "Hager Fikir Website",
+    description: "A website for the Hager Fikir theatre, showcasing its history, shows, and upcoming schedules.",
+    tags: ["React", "TypeScript", "Tailwind CSS"],
+    imageUrl: "/hf.png",
+    liveUrl: "https://hager-fikir-demo-website.vercel.app/",
+    //repoUrl: "#",
   },
 ]
 
 const skills = [
   { name: "Frontend", icon: <Layout className="h-4 w-4" />, tools: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"] },
-  { name: "Backend", icon: <Database className="h-4 w-4" />, tools: ["Node.js", "PostgreSQL", "Server Actions", "Prisma"] },
+  { name: "Backend", icon: <Database className="h-4 w-4" />, tools: ["Node.js", "Supabase", "Server Actions", "API Development"] },
   { name: "Tools", icon: <Code2 className="h-4 w-4" />, tools: ["Git", "Docker", "Vercel", "ESLint"] },
 ]
 
@@ -62,11 +78,11 @@ export default function Home() {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 md:px-12">
           <div className="flex items-center gap-2 font-bold text-xl tracking-tight">
             <Sparkles className="h-5 w-5 text-primary" />
-            <span>DevPortfolio</span>
+            <span>OritSamuel</span>
           </div>
           <nav className="hidden md:flex gap-8 text-sm font-medium text-muted-foreground hover:text-foreground">
             <a href="#projects" className="transition-colors hover:text-foreground">Projects</a>
-            <a href="#skills" className="transition-colors hover:text-foreground">Skills</a>
+          //  <a href="#skills" className="transition-colors hover:text-foreground">Skills</a>
             <a href="#contact" className="transition-colors hover:text-foreground">Contact</a>
           </nav>
           <div className="flex items-center gap-4">
@@ -130,7 +146,7 @@ export default function Home() {
         </Section>
 
         {/* Skills Section */}
-        <Section id="skills" className="bg-secondary/20 rounded-3xl my-12">
+        {/* <Section id="skills" className="bg-secondary/20 rounded-3xl my-12">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
               <h2 className="text-3xl font-bold tracking-tight mb-6">Technical Arsenal</h2>
@@ -165,7 +181,7 @@ export default function Home() {
               <div className="absolute -bottom-6 -left-6 h-32 w-32 rounded-full bg-primary/10 blur-3xl" />
             </div>
           </div>
-        </Section>
+        </Section> */}
 
         {/* Contact Section */}
         <Section id="contact" className="text-center">
@@ -179,7 +195,7 @@ export default function Home() {
                 <Mail className="mr-2 h-5 w-5" />
                 Shoot me an email
               </Button>
-              <a href="#" className="font-medium hover:text-primary transition-colors flex items-center gap-1 group">
+              <a href="www.linkedin.com/in/orit-samuel" className="font-medium hover:text-primary transition-colors flex items-center gap-1 group">
                 View LinkedIn
                 <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </a>
@@ -192,9 +208,9 @@ export default function Home() {
         <div className="mx-auto max-w-7xl flex flex-col md:flex-row items-center justify-between gap-6 text-muted-foreground text-sm text-center">
           <p>© 2026 Developer Portfolio. Built with Next.js & Tailwind CSS.</p>
           <div className="flex items-center gap-6">
-            <a href="#" className="hover:text-foreground transition-colors">Twitter</a>
-            <a href="#" className="hover:text-foreground transition-colors">GitHub</a>
-            <a href="#" className="hover:text-foreground transition-colors">LinkedIn</a>
+          //  <a href="#" className="hover:text-foreground transition-colors">Twitter</a>
+            <a href="https://github.com/oritsamuel" className="hover:text-foreground transition-colors">GitHub</a>
+            <a href="www.linkedin.com/in/orit-samuel" className="hover:text-foreground transition-colors">LinkedIn</a>
           </div>
         </div>
       </footer>
